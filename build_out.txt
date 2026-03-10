@@ -1,0 +1,72 @@
+Running Gradle task 'assembleDebug'...                          
+lib/features/auth/presentation/screens/sign_in_screen.dart:4:8: Error: Error when reading 'lib/features/core/widgets/fade_up_animation.dart': The system cannot find the path specified
+import '../../../core/widgets/fade_up_animation.dart';
+       ^
+lib/features/auth/presentation/screens/sign_in_screen.dart:112:15: Error: The method 'FadeUpAnimation' isn't defined for the type '_SignInScreenState'.
+ - '_SignInScreenState' is from 'package:libro/features/auth/presentation/screens/sign_in_screen.dart' ('lib/features/auth/presentation/screens/sign_in_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'FadeUpAnimation'.
+              FadeUpAnimation(
+              ^^^^^^^^^^^^^^^
+lib/features/auth/presentation/screens/sign_in_screen.dart:127:15: Error: The method 'FadeUpAnimation' isn't defined for the type '_SignInScreenState'.
+ - '_SignInScreenState' is from 'package:libro/features/auth/presentation/screens/sign_in_screen.dart' ('lib/features/auth/presentation/screens/sign_in_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'FadeUpAnimation'.
+              FadeUpAnimation(
+              ^^^^^^^^^^^^^^^
+lib/features/auth/presentation/screens/sign_in_screen.dart:144:17: Error: The method 'FadeUpAnimation' isn't defined for the type '_SignInScreenState'.
+ - '_SignInScreenState' is from 'package:libro/features/auth/presentation/screens/sign_in_screen.dart' ('lib/features/auth/presentation/screens/sign_in_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'FadeUpAnimation'.
+                FadeUpAnimation(
+                ^^^^^^^^^^^^^^^
+lib/features/auth/presentation/screens/sign_in_screen.dart:173:15: Error: The method 'FadeUpAnimation' isn't defined for the type '_SignInScreenState'.
+ - '_SignInScreenState' is from 'package:libro/features/auth/presentation/screens/sign_in_screen.dart' ('lib/features/auth/presentation/screens/sign_in_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'FadeUpAnimation'.
+              FadeUpAnimation(
+              ^^^^^^^^^^^^^^^
+lib/features/auth/presentation/screens/sign_in_screen.dart:201:15: Error: The method 'FadeUpAnimation' isn't defined for the type '_SignInScreenState'.
+ - '_SignInScreenState' is from 'package:libro/features/auth/presentation/screens/sign_in_screen.dart' ('lib/features/auth/presentation/screens/sign_in_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'FadeUpAnimation'.
+              FadeUpAnimation(
+              ^^^^^^^^^^^^^^^
+lib/features/auth/presentation/screens/sign_in_screen.dart:237:15: Error: The method 'FadeUpAnimation' isn't defined for the type '_SignInScreenState'.
+ - '_SignInScreenState' is from 'package:libro/features/auth/presentation/screens/sign_in_screen.dart' ('lib/features/auth/presentation/screens/sign_in_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'FadeUpAnimation'.
+              FadeUpAnimation(
+              ^^^^^^^^^^^^^^^
+lib/features/auth/presentation/screens/sign_in_screen.dart:265:15: Error: The method 'FadeUpAnimation' isn't defined for the type '_SignInScreenState'.
+ - '_SignInScreenState' is from 'package:libro/features/auth/presentation/screens/sign_in_screen.dart' ('lib/features/auth/presentation/screens/sign_in_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'FadeUpAnimation'.
+              FadeUpAnimation(
+              ^^^^^^^^^^^^^^^
+lib/features/auth/presentation/screens/sign_in_screen.dart:287:15: Error: The method 'FadeUpAnimation' isn't defined for the type '_SignInScreenState'.
+ - '_SignInScreenState' is from 'package:libro/features/auth/presentation/screens/sign_in_screen.dart' ('lib/features/auth/presentation/screens/sign_in_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'FadeUpAnimation'.
+              FadeUpAnimation(
+              ^^^^^^^^^^^^^^^
+lib/features/auth/presentation/screens/sign_in_screen.dart:321:15: Error: The method 'FadeUpAnimation' isn't defined for the type '_SignInScreenState'.
+ - '_SignInScreenState' is from 'package:libro/features/auth/presentation/screens/sign_in_screen.dart' ('lib/features/auth/presentation/screens/sign_in_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'FadeUpAnimation'.
+              FadeUpAnimation(
+              ^^^^^^^^^^^^^^^
+lib/features/auth/presentation/screens/sign_in_screen.dart:352:15: Error: The method 'FadeUpAnimation' isn't defined for the type '_SignInScreenState'.
+ - '_SignInScreenState' is from 'package:libro/features/auth/presentation/screens/sign_in_screen.dart' ('lib/features/auth/presentation/screens/sign_in_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named 'FadeUpAnimation'.
+              FadeUpAnimation(
+              ^^^^^^^^^^^^^^^
+Target kernel_snapshot_program failed: Exception
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFlutterBuildDebug'.
+> Process 'command 'C:\src\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 20s
+Running Gradle task 'assembleDebug'...                             21.3s
+Gradle task assembleDebug failed with exit code 1
